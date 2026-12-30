@@ -1,0 +1,10 @@
+order_id,date,product,branch,quantity,price
+1,2026-12-01,Chair,Cairo,2,1500
+2,2026-12-01,Table,Giza,1,2500
+3,2026-12-02,Desk,Cairo,3,4000
+4,2026-12-03,Chair,Giza,4,1500
+5,2026-12-04,Table,Cairo,2,2500
+6,2026-12-05,Door,Giza,1,3500
+7,2026-12-06,Chair,Cairo,3,
+8,2026-12-07,Desk,Giza,,4000
+1,2026-12-01,Chair,Cairo,2,1500
